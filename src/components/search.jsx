@@ -1,4 +1,4 @@
-const Search = ({ search, setSearch }) => {
+const Search = ({ searchTerm, setSearchTerm }) => {
   return (
     <div className="search">
       <div>
@@ -6,8 +6,8 @@ const Search = ({ search, setSearch }) => {
         <input
           type="text"
           placeholder="Search through thousands of movies"
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
+          value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}
         />
       </div>
     </div>
