@@ -1,16 +1,106 @@
-# React + Vite
+# 📚 Table of Contents
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- [Getting Started](#️-getting-started)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Prerequisites](#️-prerequisites)
+- [Installation](#-installation)
+- [Run Development Server](#️-running-development-server)
+- [Environment Variables](#-environment-variables)
+- [Dependencies Reference](#-dependencies-reference)
+- [License](#-license)
+- [Acknowledgements](#-acknowledgements)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛡️ Getting Started
 
-## React Compiler
+### Movie App
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Seach through thousands of movies and find trending movies easily without any problem.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧰 Features
+
+- Find your favorite movie fast and efficient
+- Get trending movies update in realtime 
+
+
+---
+
+## 🧰 Tech Stack
+
+| Tool                   | Purpose                    |
+| ---------------------- | -------------------------- |
+| **Node.js**            | Runtime                    |
+| **Vite**               | UI build tool              |
+| **React**              | UI Framework               |
+| **Tailwindcss**        | CSS Framework              |
+| **ESLint**             | Code linting               |
+
+---
+
+## ⚙️ Prerequisites
+
+- Node.js v18+
+
+---
+
+## 📥 Installation
+
+```bash
+git clone https://github.com/mohamedfares186/react-movie/
+cd app
+npm install
+```
+
+---
+
+### ⚙️ Running development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 Environment Variables
+
+```env
+VITE_MOVIES_API=themoviesdb_api_key
+
+VITE_BASE_URL=appwrite_base_url
+
+VITE_APPWRITE_PROJECT_ID =appwrite_project_id
+VITE_APPWRITE_DATABASE_ID=appwrite_database_id
+VITE_APPWRITE_TABLE_ID=appwite_table_id
+VITE_APPWRITE_PROJECT_NAME =appwrite_project_name
+VITE_APPWRITE_ENDPOINT =appwrite_endpoint
+
+```
+
+---
+
+## 📘 Dependencies Reference
+
+- [Vite](https://vite.dev/)
+- [React](https://react.dev/)
+- [Tailwindcss](https://tailwindcss.com/)
+- [Eslint](https://eslint.org/)
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.  
+See the full license in [LICENSE.txt](./LICENSE.txt).
+
+---
+
+## 🙌 Acknowledgements
+
+Big thanks to JavaScript Mastery for the amazing React tutorial.
+
+- [JavaScript Mastery channel](https://www.youtube.com/@javascriptmastery)
+- [Tutorial](https://www.youtube.com/watch?v=dCLhUialKPQ)
